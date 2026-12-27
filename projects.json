@@ -1,5 +1,13 @@
 [
     {
+        "name": "VolGuard_AI",
+        "description": "VolGuard AI predicts short-term market volatility (5-day annualized realized volatility) for major equity indices (such as S&P 500 / SPY and NIFTY 50 / ^NSEI) using an econometric multi-model approach, chronological walk-forward validation, and an interactive risk intelligence dashboard.",
+        "html_url": "https://github.com/adharshsajuofficial/VolGuard_AI",
+        "language": "Python",
+        "category": "code",
+        "updated_at": "2026-12-26T16:15:02Z"
+    },
+    {
         "name": "adharshsajuofficial",
         "description": null,
         "html_url": "https://github.com/adharshsajuofficial/adharshsajuofficial",
@@ -38,14 +46,6 @@
         "language": "JavaScript",
         "category": "web",
         "updated_at": "2026-11-10T04:22:27Z"
-    },
-    {
-        "name": "VolGuard_AI",
-        "description": null,
-        "html_url": "https://github.com/adharshsajuofficial/VolGuard_AI",
-        "language": "Python",
-        "category": "code",
-        "updated_at": "2026-11-10T04:22:16Z"
     },
     {
         "name": "CustomerFinder",
